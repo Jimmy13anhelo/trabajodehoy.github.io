@@ -1,0 +1,97 @@
+/* Estilo del Título y Body */
+body {
+    font-family: 'Arial Black', sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 30px;
+    background-color: #f0f0f0;
+}
+
+h1 {
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+
+/* --- CONTENEDORES CON BORDES DE COLORES --- */
+
+/* Borde exterior Negro */
+.padre-todo {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    padding: 30px;
+    border: 8px solid black;
+    width: fit-content;
+    background-color: white;
+}
+
+/* Sección de arriba con Borde Azul */
+.bloque-arriba {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    border: 5px solid #0000FF; /* Azul */
+    padding: 20px;
+}
+
+/* Sección de abajo (separa las dos columnas) */
+.bloque-abajo {
+    display: flex;
+    justify-content: space-between;
+    gap: 60px; /* Hueco grande en medio */
+}
+
+/* Columna Izquierda con Borde Verde */
+.columna-izq {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    border: 5px solid #008000; /* Verde */
+    padding: 20px;
+}
+
+/* Columna Derecha con Borde Naranja */
+.columna-der {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    border: 5px solid #FF8C00; /* Naranja */
+    padding: 20px;
+}
+
+/* --- ESTILO DE LAS CAJAS (Negro y Amarillo) --- */
+
+.caja-normal, .caja-ancha, .caja-grande, .caja-larga {
+    background-color: black;
+    color: yellow;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+    font-weight: bold;
+    border: 2px solid #444;
+}
+
+/* --- TAMAÑOS DE LAS CAJAS (MÁS GRANDES) --- */
+
+.caja-normal {
+    width: 120px;
+    height: 120px;
+}
+
+.caja-ancha {
+    width: 400px; /* Caja 2 muy ancha */
+    height: 120px;
+}
+
+.caja-grande {
+    width: 250px; /* Cajas 4 y 5 grandes */
+    height: 250px;
+}
+
+.caja-larga {
+    width: 300px; /* Cajas 6 a 10 rectangulares */
+    height: 60px;
+}
